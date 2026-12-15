@@ -169,7 +169,10 @@ try {
     },
   };
   card.setConfig(automatic); card.hass = hass;
-  await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+  // Headless Chrome's virtual-time DOM dump can defer animation frames forever.
+  // Yield one task, then fit synchronously; geometry reads force layout without
+  // requiring a painted frame. Keep all visible-path assertions below.
+  await new Promise((resolve) => setTimeout(resolve, 0));
   card._fitScene();
   assert(!card._automaticGeometry.warnings.length, "automatic paths find routes at the actual viewport width");
   assert(card._id("gridFlow").querySelector(".wire").getTotalLength() > 0, "Grid line is visible at the actual viewport width");
