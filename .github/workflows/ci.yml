@@ -1,0 +1,31 @@
+name: Validate release candidate
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: npm ci --ignore-scripts
+      - run: npm run test:release
+        env:
+          CHROME_BIN: /usr/bin/google-chrome
+      - uses: actions/upload-artifact@v4
+        with:
+          name: customisable-solar-card-beta
+          path: |
+            dist/customisable-solar-card.js
+            dist/customisable-solar-card.zip
+            dist/build-meta.json
+            dist/preview-*.png

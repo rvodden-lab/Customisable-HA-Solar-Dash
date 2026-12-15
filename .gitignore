@@ -1,0 +1,10 @@
+dist/*
+!dist/customisable-solar-card.js
+node_modules/
+coverage/
+*.log
+*.local.*
+.DS_Store
+__pycache__/
+.env
+.env.*

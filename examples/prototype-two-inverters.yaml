@@ -1,0 +1,129 @@
+# Archived schema-1 prototype example, not compatible with the restored card.
+# Supply house and vehicle image URLs from the target installation.
+type: custom:customisable-solar-card
+schema_version: 1
+title: "Solar power"
+scene:
+  image: ""
+  aspect_ratio: 1.7777777778
+plant:
+  solar_power: ""
+  home_power: ""
+  grid_import_power: ""
+  grid_export_power: ""
+  battery_soc: ""
+  daily_solar_energy: ""
+equipment:
+  - id: solar
+    type: solar
+    name: "Solar"
+    x: 65
+    y: 12
+    width: 8
+    height: 8
+  - id: grid
+    type: grid
+    name: "Grid"
+    x: 10
+    y: 45
+    width: 7
+    height: 10
+  - id: home
+    type: home
+    name: "House"
+    x: 88
+    y: 45
+    width: 7
+    height: 10
+  - id: inverter_1
+    type: inverter
+    name: "Inverter 1"
+    x: 34
+    y: 40
+    width: 6
+    height: 13
+    entities:
+      power: ""
+  - id: inverter_2
+    type: inverter
+    name: "Inverter 2"
+    x: 64
+    y: 40
+    width: 6
+    height: 13
+    entities:
+      power: ""
+  - id: battery_1
+    type: battery
+    name: "Battery stack 1"
+    x: 34
+    y: 73
+    width: 8
+    height: 16
+    entities:
+      power: ""
+      soc: ""
+      capacity: ""
+  - id: battery_2
+    type: battery
+    name: "Battery stack 2"
+    x: 64
+    y: 73
+    width: 8
+    height: 16
+    entities:
+      power: ""
+      soc: ""
+      capacity: ""
+connections:
+  - id: solar_to_inverter_1
+    from: solar
+    to: inverter_1
+    power_entity: ""
+    points:
+      - - 34
+        - 12
+  - id: solar_to_inverter_2
+    from: solar
+    to: inverter_2
+    power_entity: ""
+  - id: inverter_1_battery_1
+    from: inverter_1
+    to: battery_1
+    power_entity: ""
+    multiplier: 1
+  - id: inverter_2_battery_2
+    from: inverter_2
+    to: battery_2
+    power_entity: ""
+    multiplier: 1
+  - id: grid_to_inverter_1
+    from: grid
+    to: inverter_1
+    power_entity: ""
+    points:
+      - - 10
+        - 40
+  - id: grid_to_inverter_2
+    from: grid
+    to: inverter_2
+    power_entity: ""
+    points:
+      - - 10
+        - 25
+      - - 64
+        - 25
+  - id: inverter_1_home
+    from: inverter_1
+    to: home
+    power_entity: ""
+    points:
+      - - 34
+        - 57
+      - - 88
+        - 57
+  - id: inverter_2_home
+    from: inverter_2
+    to: home
+    power_entity: ""
+vehicle_packs: []

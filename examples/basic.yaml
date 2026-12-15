@@ -1,0 +1,7 @@
+type: custom:customisable-solar-card
+schema_version: 2
+title: "Power"
+name: ""
+scene:
+  auto_routes: true
+# Choose real entities in the visual editor; omitted mappings use Sigenergy defaults.

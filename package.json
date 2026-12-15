@@ -1,0 +1,26 @@
+{
+  "name": "customisable-ha-solar-dash",
+  "version": "0.3.0-beta.1",
+  "private": true,
+  "type": "module",
+  "description": "Configurable Home Assistant solar scene with independently mapped equipment",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rvodden-lab/Customisable-HA-Solar-Dash.git"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js test/*.test.mjs",
+    "test:browser": "python3 tools/browser_test.py",
+    "check": "node tools/check.mjs",
+    "build": "node tools/build.mjs",
+    "package": "npm run build && python3 tools/package.py",
+    "test:release": "npm run check && npm test && npm run build && node tools/verify-release.mjs && npm run test:browser && python3 tools/package.py"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

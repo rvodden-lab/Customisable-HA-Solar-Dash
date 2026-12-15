@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "_instructions": [
+    "Upload house packs to config/www/image/solar-packs/houses/<pack-name>/ and car packs to config/www/image/solar-packs/cars/<pack-name>/.",
+    "Standard: genuine WebP in a flat folder, with sunny-day.webp, clear-night.webp, cloudy-day.webp and cloudy-night.webp naming. Cars need alpha transparency.",
+    "Duplicate a pack entry below, set a unique lowercase id/name and change directory to its /local/ URL, ending with /. config/www/ maps to /local/.",
+    "Legacy files remain supported: choose their actual format (jpg/png/webp/avif) and layout (flat/day-night). Car frame is cropped or canvas.",
+    "Only entries in packs are selectable. Keep version at 1; do not use JSON comments or trailing commas.",
+    "After saving, click Load/refresh installed packs in the card editor, choose the new pack and save the card. Folder discovery is not automatic."
+  ],
+  "packs": [
+    {
+      "id": "my-house",
+      "kind": "house",
+      "name": "My house",
+      "directory": "/local/image/solar-packs/houses/my-house/",
+      "layout": "flat",
+      "format": "webp"
+    },
+    {
+      "id": "my-car",
+      "kind": "car",
+      "name": "My car",
+      "directory": "/local/image/solar-packs/cars/my-car/",
+      "layout": "flat",
+      "format": "webp",
+      "frame": "cropped"
+    }
+  ]
+}

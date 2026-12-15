@@ -1,0 +1,7 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 58 78" role="img" aria-label="Generic EV charger">
+  <rect x="7" y="3" width="36" height="56" rx="9" fill="#263e49" stroke="#a7bbc3" stroke-width="2"/>
+  <path d="m28 13-8 14h8l-5 13 13-18h-9z" fill="#6fe0c7"/>
+  <path d="M43 27h5q6 0 6 6v32q0 8-8 8H31q-7 0-7-7v-6" fill="none" stroke="#9db0b7" stroke-width="3"/>
+  <circle cx="25" cy="48" r="2" fill="#6fe0c7"/>
+</svg>

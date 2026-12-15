@@ -1,0 +1,29 @@
+Customisable HA Solar Dash — 0.3.0-beta.1
+Copyright 2025-2026 Jean-Yves Avenard
+Copyright 2026 Customisable HA Solar Dash contributors
+
+Includes an Apache-2.0 derivative of Sigenergy Flow Card v75:
+https://github.com/jyavenard/sigenergy-flow-card
+Source: the owner's deployed, previously customised v75 engine.
+Source SHA-256: 72446aba9b94e1289a3411b2722ae7c94db30c091d6f374f1260aa1e9f3c1836
+
+The original copyright/licence header is retained in src/sigenergy-base.js.
+Changes to that derivative: exports instead of original element registration;
+instance-isolated scene geometry; removed all embedded images and site paths;
+external equipment artwork; distinct learned-overhead browser storage key.
+The wrapper adds entity-selection forms, configurable image references, native
+geometry overrides and independently mapped equipment/links.
+The historical/statistics/rendering engine is preserved, not reimplemented.
+tools/vendor_base.py documents the guarded conversion.
+Later changes add automatic rectilinear routes anchored to rendered equipment
+and marker content, responsive line styling, and generic equipment SVG artwork.
+The release build embeds those reviewed SVGs in a single JavaScript module.
+The vendor conversion script describes the initial derivative, not these later
+wrapper, routing and packaging changes.
+This is not endorsed by the upstream author.
+
+Equipment artwork in this release consists of original generic geometric SVGs,
+licensed under Apache-2.0; see assets/equipment/PROVENANCE.md.
+Previously staged manufacturer/product artwork with unverified rights has not
+been included. No house or vehicle image packs are included.
+The code licence does not grant rights to third-party trademarks or user images.

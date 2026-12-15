@@ -1,0 +1,8 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 84" role="img" aria-label="Generic inverter">
+  <rect x="3" y="2" width="64" height="79" rx="8" fill="#edf2f4" stroke="#53666c" stroke-width="2"/>
+  <rect x="14" y="17" width="42" height="25" rx="4" fill="#233f4b"/>
+  <path d="M20 30h9l4-7 5 13 4-6h8" fill="none" stroke="#6fe0c7" stroke-width="2"/>
+  <circle cx="35" cy="55" r="3" fill="#19b595"/>
+  <path d="M18 67h34m-34 5h34" stroke="#91a1a6" stroke-width="2"/>
+</svg>

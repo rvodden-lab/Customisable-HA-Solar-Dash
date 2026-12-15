@@ -1,0 +1,8 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 100" role="img" aria-label="Generic battery">
+  <rect x="4" y="2" width="88" height="95" rx="8" fill="#edf2f4" stroke="#53666c" stroke-width="2"/>
+  <path d="M5 34h86M5 65h86" stroke="#a3b1b6" stroke-width="2"/>
+  <rect x="34" y="9" width="25" height="16" rx="2" fill="#233f4b"/>
+  <path d="M59 14h3v6h-3M39 13v8m6-8v8m6-8v8" stroke="#6fe0c7" stroke-width="2"/>
+  <circle cx="48" cy="47" r="2.5" fill="#19b595"/><circle cx="48" cy="78" r="2.5" fill="#19b595"/>
+</svg>

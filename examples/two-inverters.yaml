@@ -1,0 +1,67 @@
+# Select actual per-device entities in the editor. Do not reuse plant totals here.
+type: custom:customisable-solar-card
+schema_version: 2
+title: "Power"
+name: ""
+scene:
+  image: ""
+  replace_equipment: true
+  hide_native_flows: true
+entities:
+  pv_power: ""
+  home_power: ""
+  battery_power: ""
+  battery_soc: ""
+equipment:
+  - id: inverter_1
+    name: "Inverter 1"
+    type: inverter
+    x: 25
+    y: 45
+    width: 5
+    height: 10
+    entities:
+      power: ""
+  - id: battery_1
+    name: "Battery stack 1"
+    type: battery
+    x: 25
+    y: 70
+    width: 6
+    height: 12
+    entities:
+      power: ""
+      soc: ""
+      capacity: ""
+  - id: inverter_2
+    name: "Inverter 2"
+    type: inverter
+    x: 65
+    y: 45
+    width: 5
+    height: 10
+    entities:
+      power: ""
+  - id: battery_2
+    name: "Battery stack 2"
+    type: battery
+    x: 65
+    y: 70
+    width: 6
+    height: 12
+    entities:
+      power: ""
+      soc: ""
+      capacity: ""
+connections:
+  - id: first_battery_link
+    from: inverter_1
+    to: battery_1
+    power_entity: ""
+    multiplier: 1
+  - id: second_battery_link
+    from: inverter_2
+    to: battery_2
+    power_entity: ""
+    multiplier: 1
+vehicle_packs: []
